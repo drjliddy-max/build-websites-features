@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022"],
+    "types": ["node"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "resolveJsonModule": true
+  },
+  "include": ["features/**/*.ts"],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "**/scaffold.mjs",
+    "bin",
+    "features/**/slots/*.example.ts"
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+.vercel/
+.env*
+
+# Local audit tool output (Fallow, Graphify). Regenerated on every scan.
+.fallow/
+graphify-out/
+
+# TypeScript build incremental info (dist/ IS committed: consumers install
+# this as a runtime dependency via a GitHub pin, so prebuilt output must be
+# present — no build step at consumer install time, no deploy-time bomb).
+*.tsbuildinfo

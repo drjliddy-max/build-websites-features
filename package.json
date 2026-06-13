@@ -1,0 +1,52 @@
+{
+  "name": "build-websites-features",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "The reusable feature library Site Clinic uses to build sites. Sibling to build-websites-tools (gates): this ships droppable, documented feature modules consumed as a normal runtime dependency via a tagged GitHub pin.",
+  "author": "John Liddy",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/drjliddy-max/build-websites-features.git"
+  },
+  "homepage": "https://github.com/drjliddy-max/build-websites-features#readme",
+  "bugs": {
+    "url": "https://github.com/drjliddy-max/build-websites-features/issues"
+  },
+  "keywords": [
+    "site-clinic",
+    "feature-library",
+    "outreach",
+    "lead-generation",
+    "speaker-outreach",
+    "scaffold",
+    "nextjs",
+    "vercel"
+  ],
+  "bin": {
+    "bwf": "bin/bwf.mjs"
+  },
+  "exports": {
+    "./speaker-outreach": {
+      "types": "./dist/features/speaker-outreach/src/index.d.ts",
+      "import": "./dist/features/speaker-outreach/src/index.js"
+    }
+  },
+  "files": [
+    "bin",
+    "features",
+    "dist",
+    "README.md",
+    "CATALOG.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test features/**/__tests__/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}
