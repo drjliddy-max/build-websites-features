@@ -4,7 +4,7 @@
   "type": "module",
   "description": "The reusable feature library Site Clinic uses to build sites. Sibling to build-websites-tools (gates): this ships droppable, documented feature modules consumed as a normal runtime dependency via a tagged GitHub pin.",
   "author": "John Liddy",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/drjliddy-max/build-websites-features.git"
